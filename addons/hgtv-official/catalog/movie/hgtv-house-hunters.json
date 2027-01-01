@@ -1,0 +1,95 @@
+{
+  "metas": [
+    {
+      "id": "hgtv_public_U6Ss7f3daE8",
+      "type": "movie",
+      "name": "House Hunters in Virginia — 1 Hour of Home Tours",
+      "description": "House Hunters marathon in Virginia. Official HGTV YouTube upload.",
+      "poster": "https://i.ytimg.com/vi/U6Ss7f3daE8/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/U6Ss7f3daE8/hqdefault.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Reality",
+        "Home & Garden"
+      ]
+    },
+    {
+      "id": "hgtv_public_hCEKiUYZkSY",
+      "type": "movie",
+      "name": "House Hunters — South Carolina Homes",
+      "description": "House Hunters compilation featuring homes across South Carolina. Official HGTV YouTube upload.",
+      "poster": "https://i.ytimg.com/vi/hCEKiUYZkSY/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/hCEKiUYZkSY/hqdefault.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Reality",
+        "Home & Garden"
+      ]
+    },
+    {
+      "id": "hgtv_public_CODCBjTeaxU",
+      "type": "movie",
+      "name": "House Hunters — Las Vegas (3-Hour Marathon)",
+      "description": "Three-hour House Hunters marathon featuring Las Vegas home buyers. Official HGTV YouTube upload.",
+      "poster": "https://i.ytimg.com/vi/CODCBjTeaxU/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/CODCBjTeaxU/hqdefault.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Reality",
+        "Home & Garden"
+      ]
+    },
+    {
+      "id": "hgtv_public_lCKG2hh1nt0",
+      "type": "movie",
+      "name": "House Hunters — Boston Buyers",
+      "description": "Two-hour House Hunters marathon exploring Massachusetts homes. Official HGTV YouTube upload.",
+      "poster": "https://i.ytimg.com/vi/lCKG2hh1nt0/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/lCKG2hh1nt0/hqdefault.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Reality",
+        "Home & Garden"
+      ]
+    },
+    {
+      "id": "hgtv_public_4wERKWVnO58",
+      "type": "movie",
+      "name": "House Hunters — Detroit Dream Homes",
+      "description": "Full-episode marathon centered on house hunting in Detroit. Official HGTV YouTube upload.",
+      "poster": "https://i.ytimg.com/vi/4wERKWVnO58/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/4wERKWVnO58/hqdefault.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Reality",
+        "Home & Garden"
+      ]
+    },
+    {
+      "id": "hgtv_public_HV0zPqmoaGg",
+      "type": "movie",
+      "name": "House Hunters — 90s Homes and Throwbacks",
+      "description": "One-hour full-episode marathon of retro home tours. Official HGTV YouTube upload.",
+      "poster": "https://i.ytimg.com/vi/HV0zPqmoaGg/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/HV0zPqmoaGg/hqdefault.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Reality",
+        "Home & Garden"
+      ]
+    },
+    {
+      "id": "hgtv_public_ezwjQ7JFHZQ",
+      "type": "movie",
+      "name": "House Hunters — First Season Recaps",
+      "description": "Official compilation of season one recaps; not complete episodes. Official HGTV YouTube upload.",
+      "poster": "https://i.ytimg.com/vi/ezwjQ7JFHZQ/hqdefault.jpg",
+      "background": "https://i.ytimg.com/vi/ezwjQ7JFHZQ/hqdefault.jpg",
+      "posterShape": "landscape",
+      "genres": [
+        "Reality",
+        "Home & Garden"
+      ]
+    }
+  ]
+}
