@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "hgtv_public_hCEKiUYZkSY",
+    "type": "movie",
+    "name": "House Hunters — South Carolina Homes",
+    "description": "House Hunters compilation featuring homes across South Carolina. Official HGTV YouTube upload.",
+    "poster": "https://i.ytimg.com/vi/hCEKiUYZkSY/hqdefault.jpg",
+    "background": "https://i.ytimg.com/vi/hCEKiUYZkSY/hqdefault.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Reality",
+      "Home & Garden"
+    ]
+  }
+}
