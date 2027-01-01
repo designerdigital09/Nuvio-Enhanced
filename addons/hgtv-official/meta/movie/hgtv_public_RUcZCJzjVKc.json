@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "id": "hgtv_public_RUcZCJzjVKc",
+    "type": "movie",
+    "name": "House Hunters — House Hunting Across Germany",
+    "description": "Full-episode marathon exploring homes across Germany. Official HGTV YouTube upload.",
+    "poster": "https://i.ytimg.com/vi/RUcZCJzjVKc/hqdefault.jpg",
+    "background": "https://i.ytimg.com/vi/RUcZCJzjVKc/hqdefault.jpg",
+    "posterShape": "landscape",
+    "genres": [
+      "Reality",
+      "Home & Garden"
+    ]
+  }
+}
