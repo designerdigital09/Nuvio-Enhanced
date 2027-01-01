@@ -1,0 +1,46 @@
+{
+  "id": "com.designerdigital09.hgtv.publicvideos",
+  "version": "1.0.0",
+  "name": "HGTV Official Video Sources (Unofficial Add-on)",
+  "description": "Curated official HGTV YouTube House Hunters marathons and recaps. No API key. Videos are supplied by HGTV on YouTube, not rehosted. Player support varies.",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "hgtv_public_"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "hgtv_public_"
+      ]
+    }
+  ],
+  "types": [
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "hgtv-house-hunters",
+      "name": "HGTV • House Hunters Marathons"
+    },
+    {
+      "type": "movie",
+      "id": "hgtv-international",
+      "name": "HGTV • International House Hunters"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "configurationRequired": false
+  }
+}
